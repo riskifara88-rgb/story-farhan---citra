@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b72f61">
+  <title>Farhan ❤️ Citra — Our Love Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hearts"></div>
+
+  <!-- Opening / Door -->
+  <div class="opening-screen" id="openingScreen">
+    <div class="opening-glow"></div>
+    <div class="door-wrap">
+      <div class="door-frame">
+        <div class="door" id="door">
+          <div class="door-top-heart">♥</div>
+          <div class="door-name">F & C</div>
+          <div class="door-handle"></div>
+          <div class="door-date">14 • 03 • 2024</div>
+        </div>
+      </div>
+    </div>
+    <p class="opening-eyebrow">A little story made with love</p>
+    <h1>Untuk Farhan & Citra</h1>
+    <p class="opening-subtitle">Ada sebuah cerita yang menunggu untuk dibuka…</p>
+    <button class="open-door-btn" id="openDoor">♡ Buka Pintu ♡</button>
+  </div>
+
+  <!-- Questions -->
+  <div class="question-screen hidden" id="questionScreen">
+    <div class="question-card">
+      <div class="question-icon">💌</div>
+      <p class="eyebrow">Sebelum masuk...</p>
+      <h2 id="questionTitle">Siap membuka cerita kita?</h2>
+      <p id="questionText">Jawab beberapa pertanyaan kecil dulu ya ❤️</p>
+      <div class="question-options" id="questionOptions"></div>
+      <button class="skip-question" id="skipQuestion">Lewati</button>
+    </div>
+  </div>
+
+  <button class="music-btn" id="musicBtn" aria-label="Putar musik">🎵</button>
+  <audio id="bgMusic" loop>
+    <source src="music/romantis.mp3" type="audio/mpeg">
+  </audio>
+
+  <main id="mainContent" class="site-content">
+    <section class="hero">
+      <div class="hero-card">
+        <p class="eyebrow">Our Little Love Story</p>
+        <h1>Muhammad Farhan <span>❤️</span> Citra Widya Ningrum</h1>
+        <p class="date">14 Maret 2024</p>
+        <p class="intro">Satu tanggal, satu cerita, dan begitu banyak alasan untuk terus bersyukur telah dipertemukan.</p>
+        <a class="btn" href="#story">Lihat Cerita Kita ↓</a>
+      </div>
+    </section>
+
+    <section id="story" class="section story-section">
+      <p class="eyebrow">A Story To Remember</p>
+      <h2>Perjalanan Kita 💕</h2>
+      <div class="timeline">
+        <article class="timeline-item"><div class="dot">💗</div><div class="timeline-card"><span>14 Maret 2024</span><h3>Hari Kita Dimulai</h3><p>Hari sederhana yang akhirnya menjadi salah satu tanggal paling istimewa dalam cerita kita.</p></div></article>
+        <article class="timeline-item"><div class="dot">✨</div><div class="timeline-card"><span>Hari demi hari</span><h3>Belajar Saling Mengerti</h3><p>Kita tumbuh bersama, belajar memahami kekurangan, menghargai kelebihan, dan menjaga satu sama lain.</p></div></article>
+        <article class="timeline-item"><div class="dot">💞</div><div class="timeline-card"><span>Sampai hari ini</span><h3>Masih Memilih Kita</h3><p>Semoga cerita ini terus punya halaman baru, dengan lebih banyak tawa, doa, dan kenangan indah.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section gallery-section">
+      <p class="eyebrow">Our Memories</p>
+      <h2>Album Kenangan 📸</h2>
+      <p class="gallery-subtitle">“Potongan kecil dari cerita besar kita.”</p>
+      <div class="elegant-gallery" id="gallery">
+        <button class="memory-card featured" data-index="0" type="button">
+          <img src="images/gallery/f.jpeg" alt="Kenangan 1">
+          <span class="memory-caption"><b>Our Beginning</b><small>14 Maret 2024</small></span>
+        </button>
+        <button class="memory-card" data-index="1" type="button">
+          <img src="images/gallery/d.jpeg" alt="Kenangan 2">
+          <span class="memory-caption"><b>A Sweet Moment</b><small>A moment to remember</small></span>
+        </button>
+        <button class="memory-card" data-index="2" type="button">
+          <img src="images/gallery/b.jpeg" alt="Kenangan 3">
+          <span class="memory-caption"><b>Just Us</b><small>Just the two of us</small></span>
+        </button>
+        <button class="memory-card" data-index="3" type="button">
+          <img src="images/gallery/c.jpeg" alt="Kenangan 4">
+          <span class="memory-caption"><b>Little Happiness</b><small>Little things matter</small></span>
+        </button>
+        <button class="memory-card" data-index="4" type="button">
+          <img src="images/gallery/a.jpeg" alt="Kenangan 5">
+          <span class="memory-caption"><b>Our Day</b><small>Another beautiful day</small></span>
+        </button>
+        <button class="memory-card featured" data-index="5" type="button">
+          <img src="images/gallery/a.jpeg" alt="Kenangan 6">
+          <span class="memory-caption"><b>A Beautiful Memory</b><small>Saved in our hearts</small></span>
+        </button>
+        <button class="memory-card" data-index="6" type="button">
+          <img src="images/gallery/b.jpeg" alt="Kenangan 7">
+          <span class="memory-caption"><b>Together</b><small>Better together</small></span>
+        </button>
+        <button class="memory-card" data-index="7" type="button">
+          <img src="images/gallery/e.jpeg" alt="Kenangan 8">
+          <span class="memory-caption"><b>Your Smile</b><small>Your smile, my favorite</small></span>
+        </button>
+        <button class="memory-card" data-index="8" type="button">
+          <img src="images/gallery/d.jpeg" alt="Kenangan 9">
+          <span class="memory-caption"><b>Our Story</b><small>A page of our story</small></span>
+        </button>
+        <button class="memory-card" data-index="9" type="button">
+          <img src="images/gallery/g.jpeg" alt="Kenangan 10">
+          <span class="memory-caption"><b>Always</b><small>Still choosing you</small></span>
+        </button>
+      </div>
+      <p class="gallery-note">Klik foto untuk melihat lebih dekat ❤️</p>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">×</button>
+      <button class="lightbox-nav prev" id="prevPhoto" aria-label="Foto sebelumnya">‹</button>
+      <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="">
+        <div class="lightbox-caption"><b id="lightboxTitle"></b><span id="lightboxSub"></span></div>
+      </div>
+      <button class="lightbox-nav next" id="nextPhoto" aria-label="Foto berikutnya">›</button>
+    </div>
+
+    <section class="section counter-section">
+      <div class="counter-card">
+        <p class="eyebrow">Together Since</p>
+        <h2>Waktu yang Kita Lewati ⏳</h2>
+        <div class="counter">
+          <div><strong id="days">0</strong><small>Hari</small></div>
+          <div><strong id="hours">00</strong><small>Jam</small></div>
+          <div><strong id="minutes">00</strong><small>Menit</small></div>
+          <div><strong id="seconds">00</strong><small>Detik</small></div>
+        </div>
+        <p>Dan semoga masih terus bertambah. ❤️</p>
+      </div>
+    </section>
+
+    <section class="section letter-section">
+      <div class="letter">
+        <p class="eyebrow">A Little Letter</p>
+        <h2>Untuk Citra 💌</h2>
+        <p>Terima kasih sudah menjadi bagian dari perjalanan ini. Mungkin kita tidak selalu sempurna, tetapi setiap tawa, cerita, dan tantangan yang kita lewati membuat hubungan ini semakin berarti.</p>
+        <p>Semoga apa pun yang terjadi nanti, kita selalu menemukan alasan untuk saling menghargai, saling mendukung, dan menjaga cerita yang sudah kita mulai.</p>
+        <p class="signature">— Farhan ❤️</p>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div>
+        <p class="eyebrow">Forever?</p>
+        <h2>Kalau boleh memilih,<br>aku tetap memilih kamu. ❤️</h2>
+        <p>14 Maret 2024 — dan semoga seterusnya.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with ❤️ for Farhan & Citra</footer>
+  <script src="script.js"></script>
+</body>
+</html>
