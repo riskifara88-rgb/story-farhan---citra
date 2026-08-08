@@ -145,19 +145,43 @@ function createHeart(){
 setInterval(createHeart,900);
 
 const memories=[
-{src:"images/gallery/foto1.jpg",title:"Our Beginning",sub:"14 Maret 2024"},
-{src:"images/gallery/foto2.jpg",title:"A Sweet Moment",sub:"A moment to remember"},
-{src:"images/gallery/foto3.jpg",title:"Just Us",sub:"Just the two of us"},
-{src:"images/gallery/foto4.jpg",title:"Little Happiness",sub:"Little things matter"},
-{src:"images/gallery/foto5.jpg",title:"Our Day",sub:"Another beautiful day"},
-{src:"images/gallery/foto6.jpg",title:"A Beautiful Memory",sub:"Saved in our hearts"},
-{src:"images/gallery/foto7.jpg",title:"Together",sub:"Better together"},
-{src:"images/gallery/foto8.jpg",title:"Your Smile",sub:"Your smile, my favorite"},
-{src:"images/gallery/foto9.jpg",title:"Our Story",sub:"A page of our story"},
-{src:"images/gallery/foto10.jpg",title:"Always",sub:"Still choosing you"},
-{src:"images/gallery/foto11.jpg",title:"One More Memory",sub:"Keep this forever"},
-{src:"images/gallery/foto12.jpg",title:"Forever Us",sub:"And many more to come"}];
+{src:"images/gallery/f.jpeg",title:"Our Beginning",sub:"14 Maret 2024"},
+{src:"images/gallery/d.jpeg",title:"A Sweet Moment",sub:"A moment to remember"},
+{src:"images/gallery/b.jpeg",title:"Just Us",sub:"Just the two of us"},
+{src:"images/gallery/c.jpeg",title:"Little Happiness",sub:"Little things matter"},
+{src:"images/gallery/a.jpeg",title:"Our Day",sub:"Another beautiful day"},
+{src:"images/gallery/a.jpeg",title:"A Beautiful Memory",sub:"Saved in our hearts"},
+{src:"images/gallery/b.jpeg",title:"Together",sub:"Better together"},
+{src:"images/gallery/e.jpeg",title:"Your Smile",sub:"Your smile, my favorite"},
+{src:"images/gallery/d.jpeg",title:"Our Story",sub:"A page of our story"},
+{src:"images/gallery/g.jpeg",title:"Always",sub:"Still choosing you"}
+];
 const gallery=document.getElementById("gallery");
+const lightbox=document.getElementById("lightbox");
+const lightboxImage=document.getElementById("lightboxImage");
+const lightboxTitle=document.getElementById("lightboxTitle");
+const lightboxSub=document.getElementById("lightboxSub");
+let currentMemory=0;
+
+function showMemory(index){
+  if(index<0) index=memories.length-1;
+  if(index>=memories.length) index=0;
+  currentMemory=index;
+  const m=memories[index];
+  lightboxImage.src=m.src;
+  lightboxImage.alt=m.title;
+  lightboxTitle.textContent=m.title;
+  lightboxSub.textContent=m.sub;
+}
+function openMemory(index){
+  showMemory(index);
+  lightbox.classList.add("open");
+  lightbox.setAttribute("aria-hidden","false");
+}
+function closeMemory(){
+  lightbox.classList.remove("open");
+  lightbox.setAttribute("aria-hidden","true");
+}
 
 gallery.addEventListener("click",e=>{const card=e.target.closest(".memory-card");if(card)openMemory(Number(card.dataset.index))});
 document.getElementById("lightboxClose").onclick=closeMemory;

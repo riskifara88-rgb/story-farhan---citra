@@ -36,7 +36,7 @@ body.locked{overflow:hidden}
 .hero{min-height:100vh;display:grid;place-items:center;padding:30px;position:relative;isolation:isolate;overflow:hidden}
 .hero:before,.section:before,.final-section:before{content:"";position:absolute;inset:-25px;z-index:-2;background-size:cover;background-position:center;background-repeat:no-repeat;filter:blur(2px);transform:scale(1.07)}
 .hero:after,.section:after,.final-section:after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(255,225,236,.42);pointer-events:none}
-.hero:before{background-image:url("images/background/bg1.jpg")}
+.hero:before{background-image:url("images/background/f.jpeg")}
 .story-section:before{background-image:url("images/background/a.jpeg")}
 .gallery-section:before{background-image:url("images/background/b.jpeg")}
 .counter-section:before{background-image:url("images/background/c.jpeg")}
